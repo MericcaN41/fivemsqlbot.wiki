@@ -1,5 +1,3 @@
-## Nasıl Kurulur ?
-
 Her şeyden önce bilgisayarınızda **Node.js** yüklü olduğundan emin olun. [Node.js](https://nodejs.org/)
 
 Dosyaları indirip bir klasöre attıktan sonra klasörün içinde CMD açıp bunları yazın.
