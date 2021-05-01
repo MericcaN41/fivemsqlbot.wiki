@@ -7,4 +7,4 @@ Dosyaları indirip bir klasöre attıktan sonra klasörün içinde CMD açıp bu
 <p>Databaseinizin aktif olduğundan emin olun. (XAMP vs.)</p>
 <p>Config.json dosyasından komutları kullanacak rolün ID'sini girin.</p>
 <p><strong>commands</strong> klasöründen altyapınıza uygun olan <strong>envanterbilgi</strong> komutunun başındaki - işaretini kaldırın</p>
-<p>Ardından .env dosyasına botun tokenini girip <strong>baslat.bat</strong> dosyasını açın.</p>
+<p>Ardından .env dosyasına botun tokenini ve Steam Web API anahtarınızı girip <strong>baslat.bat</strong> dosyasını açın.</p>
