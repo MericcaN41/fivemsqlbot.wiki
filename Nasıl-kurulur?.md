@@ -2,8 +2,8 @@ Her şeyden önce bilgisayarınızda **Node.js** yüklü olduğundan emin olun. 
 
 Dosyaları indirip bir klasöre attıktan sonra klasörün içinde CMD açıp bu komutu yazın.
 > * npm install
-> * (İSTEĞE GÖRE) **esx_whitelist** scriptini kurun. [Link](https://github.com/esx-framework/esx_whitelist)
 
+<p>(İSTEĞE GÖRE) <strong>esx_whitelist</strong> scriptini kurun. <a href="https://github.com/esx-framework/esx_whitelist">Link</a></p>
 <p>Databaseinizin aktif olduğundan emin olun. (XAMP vs.)</p>
 <p>Config.json dosyasından komutları kullanacak rolün ID'sini girin.</p>
 <p><strong>commands</strong> klasöründen altyapınıza uygun olan <strong>envanterbilgi</strong> komutunun başındaki - işaretini kaldırın</p>
